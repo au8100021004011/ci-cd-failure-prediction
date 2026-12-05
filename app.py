@@ -28,7 +28,7 @@ def load_model():
 
 @st.cache_data
 def load_data():
-    data = pd.read_csv("ghalogs_features_step2.csv")
+    data = pd.read_csv("ghalogs_features_step2.zip", compression="zip")
     warnings = pd.read_csv("early_warning_report.csv")
     high_warnings = pd.read_csv("early_warnings_only.csv")
     shap_data = pd.read_csv("shap_global_importance.csv")

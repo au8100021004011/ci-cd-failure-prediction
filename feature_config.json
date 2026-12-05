@@ -36,5 +36,5 @@
         "runs_so_far",
         "has_run_history"
     ]
-    "threshold": 0.5
+"threshold": 0.5
 }

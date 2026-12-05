@@ -1,4 +1,4 @@
-{
+ {
     "features": [
         "log_size",
         "log_commits",
@@ -35,6 +35,6 @@
         "fail_streak",
         "runs_so_far",
         "has_run_history"
-    ]
-"threshold": 0.5
+    ],
+    "threshold": 0.5
 }
